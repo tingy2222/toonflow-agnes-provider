@@ -2,6 +2,12 @@
 
 给 [Toonflow](https://github.com/HBAI-Ltd/Toonflow-app)（开源 AI 短剧 / 漫剧制作平台）用的 **Agnes 媒体供应商适配文件**：把 Agnes 的视频模型 **Agnes Video 2.5 Flash** 和图片模型 **Agnes Image 2.5 Flash** 接入 Toonflow 2.0 的供应商体系。导入这一个文件、在设置里填上你自己的 Agnes API Key，就能在 Toonflow 的画布里直接选 Agnes 模型出图、出片，不用再走 Toonflow 官方模型平台的付费通道。
 
+## 项目介绍
+
+本项目是基于开源项目 [Toonflow](https://github.com/HBAI-Ltd/Toonflow-app)（MIT 许可证）的二次开发成果。原版 Toonflow 不能直接使用 Agnes 的模型，本项目为它新增了 Agnes 接口（媒体供应商 `agnes.ts`），使 Toonflow 可以调用 **Agnes Video 2.5 Flash**（文生视频、图生视频、首尾帧、参考图 + 参考音频对口型）和 **Agnes Image 2.5 Flash** 出图、出片。
+
+已在 Toonflow 本体内完成实测：文生视频、文生图、参考模式对口型均可正常工作。一个实测经验：对口型时把该段对应的歌词原文写进提示词，口型同步效果明显更好。
+
 仓库内容只有一个核心文件：
 
 | 文件 | 说明 |
